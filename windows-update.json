@@ -1,0 +1,86 @@
+[
+  {
+    "tag_name": "windows-v4.7.58",
+    "body": "- 标签打印重新布局，标题与统计融入预览区，减少空白，仅保留打印。\r\n- 扫码枪可在同一面板内选择、新增、改名和删除，操作更直接。\r\n- 库存详情优先利用右侧空位，窄窗使用浮层，不再挤压商品操作。\r\n- 出库日历运单合计移到右上角，同运单整组高亮更清楚。\r\n- 拣货节点与操作整合，去掉重复状态条，完成进度更直观。\r\n- 编辑订单改为右侧浮层，保留原有明细与草稿，调整窗口更方便。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.7.58-x64.zip",
+        "size": 22770958,
+        "digest": "sha256:6f233a5bf692551832c585a7723153e5586c1eed88b056183a58923f5506d4af",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.7.58/Jiemei-Windows-v4.7.58-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag_name": "windows-v4.7.57",
+    "body": "- 标签操作更简洁，仅保留打印；编辑、锁定使用图标控制。\r\n- 商品明细与月报列对齐更清晰，增加细分隔线，空白不再显示横杠。\r\n- 撤销出库悬停时红色提醒，降低误操作风险。\r\n- 出库日历支持浮动运单详情，可移动、左右调宽和展开，不挤压列表。\r\n- 产品码悬停查看品名，同运单整组高亮，单独查看运单合计箱数。\r\n- 精简单日重复汇总，保留原有订单与库存处理规则。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.7.57-x64.zip",
+        "size": 22766674,
+        "digest": "sha256:834d7f1d7a467514cd69f4c95d0563b9e0815392303a8226e19929965c0720eb",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.7.57/Jiemei-Windows-v4.7.57-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag_name": "windows-v4.7.56",
+    "body": "- 标签打印采用预览工作台，编辑和锁定更清晰，左侧调整自动同步右侧。\r\n- 标签文字布局更紧凑，底部内容居中，支持吸附与对齐辅助线。\r\n- 月报切换月份更平稳，表头保持可见，统一横向滚动。\r\n- 扫码枪选择更简洁，绿色节点直观显示每项拣货状态。\r\n- 点击商品直接查看对应批次详情，按窗口空间合理布局。\r\n- 修复更新窗口当前版本显示不准确的问题。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.7.56-x64.zip",
+        "size": 22783999,
+        "digest": "sha256:9f09c832855e0f24f465c9ecab5e606e45ad5325e3b4848b56edc94486dcdb46",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.7.56/Jiemei-Windows-v4.7.56-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag_name": "windows-v4.7.55",
+    "body": "- 紧急订单更醒目，扫码枪直接下拉选择，订单明细查看更完整。\r\n- 标签支持大批量打印、按产品选择数量，可开关编号和产品码。\r\n- 预览中可拖动标签文字并保存多套方案，打印操作更简洁。\r\n- 库存列宽、顺序和折叠状态自动保存。\r\n- 月报可持续调高，顶部查看每日统计，固定产品码并横向查看日期。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.7.55-x64.zip",
+        "size": 22766030,
+        "digest": "sha256:89196435148bf79cf387ac481c235ae79980375fb93c2f4a54ad25e986afb548",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.7.55/Jiemei-Windows-v4.7.55-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag_name": "windows-v4.7.54",
+    "body": "- 改善电脑端图片处理兼容性，保留原有库存和订单功能。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.7.54-x64.zip",
+        "size": 22754421,
+        "digest": "sha256:4e44d3a2545b93b34179df7ef5cea4a263be972ee93247567fb7e73d0bd2e5f3",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.7.54/Jiemei-Windows-v4.7.54-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag_name": "windows-v4.7.52",
+    "body": "- 出库日历按独立列显示日期、运单、商家和产品批次，查阅更清晰。\r\n- 按天显示出库箱数，窄窗口可横向滚动查看完整表格。\r\n- 保留历史搜索、日报复制和订单、库存查看操作。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.7.52-x64.zip",
+        "size": 20029366,
+        "digest": "sha256:b5931b5b9ae34d629a662c93dc130b38387b197b143324c9be3acc7c793b759b",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.7.52/Jiemei-Windows-v4.7.52-x64.zip"
+      }
+    ]
+  }
+]
