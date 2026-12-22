@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.7.59",
+    "body": "- 修复多种 GitHub 加速源的检测和下载适配，识别真实下载入口。\r\n- 聚合加速站自动解析其公布的兼容节点，保留手动选择的更新源。\r\n- 版本检查改用独立发布信息，减少共享接口限流造成的检测失败。\r\n- 更新线路支持直接检测，并显示实际节点和明确的失败原因。\r\n- 下载继续核对文件大小与完整性，取消下载和手动换源保持可用。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.7.59-x64.zip",
+        "size": 22780029,
+        "digest": "sha256:c843f07a2f294524a0e2cefdc80265e697eb40edada91284db56255ec814abe6",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.7.59/Jiemei-Windows-v4.7.59-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.7.58",
     "body": "- 标签打印重新布局，标题与统计融入预览区，减少空白，仅保留打印。\r\n- 扫码枪可在同一面板内选择、新增、改名和删除，操作更直接。\r\n- 库存详情优先利用右侧空位，窄窗使用浮层，不再挤压商品操作。\r\n- 出库日历运单合计移到右上角，同运单整组高亮更清楚。\r\n- 拣货节点与操作整合，去掉重复状态条，完成进度更直观。\r\n- 编辑订单改为右侧浮层，保留原有明细与草稿，调整窗口更方便。\r\n",
     "draft": false,
