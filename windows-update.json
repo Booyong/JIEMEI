@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.7.72",
+    "body": "- 出库日历关联运单面板记住移动位置和宽度，关闭重开后无需重新调整。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.7.72-x64.zip",
+        "size": 22888019,
+        "digest": "sha256:7dbc0b375d224c9588942fc87a6fd135b48c974cc25eab7a5500f3cbb5050318",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.7.72/Jiemei-Windows-v4.7.72-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.7.70",
     "body": "- 月报移入黄色格即可查看订单，按住 Ctrl 滚动鼠标可缩放整表、查看全月。\r\n- 标签可勾选产品依次打印，各产品分别编号，预览同步显示当前产品。\r\n- 左右标签参数更直观，方案名称可直接修改，打印界面更简洁。\r\n- 成品库存日期列改为“失效日期”，查看更清楚。\r\n",
     "draft": false,
