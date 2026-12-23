@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.8.0",
+    "body": "- 扫码枪管理面板按内容收窄，新增、编辑和删除更顺手。\r\n- 出库日历点选日期立即生效，订单日期日历常驻右侧，可快捷切换前后一天。\r\n- 月报横向滚动条加粗，更容易拖动；无数据日期完全留白，查看更清爽。\r\n- 优化版本编号，末位到9后自动进位。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.8.0-x64.zip",
+        "size": 22891662,
+        "digest": "sha256:2465bec78fa386d9a6e73b5718cad90179e4bd32c0f481172dee50476cec7eb0",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.8.0/Jiemei-Windows-v4.8.0-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.7.72",
     "body": "- 出库日历关联运单面板记住移动位置和宽度，关闭重开后无需重新调整。\r\n",
     "draft": false,
