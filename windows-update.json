@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.7.62",
+    "body": "- 标签改为单张模板编辑，锁定后查看双列排版，编号自动接续。\r\n- 打印使用系统纸张设置，支持系统打印对话框，不再强制覆盖纸张大小和方向。\r\n- 列间距可按实际标签纸调整，并随布局方案保存。\r\n- 打印区域不足时明确提示，不强行缩放或裁切内容。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.7.62-x64.zip",
+        "size": 22790129,
+        "digest": "sha256:f708914c45533b95dd968a4b9aa6601eefb5d22dc02c2a205cd360d3d3d55828",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.7.62/Jiemei-Windows-v4.7.62-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.7.60",
     "body": "- 商品明细去掉品名列，产品码悬停可查看完整品名，列布局更紧凑。\r\n- 订单信息、操作图标、拣货进度与合计统一收紧，右侧留出详情空间。\r\n- 库存详情改为右侧独立显示，不再遮挡商品表头、拣货与编辑操作。\r\n- 列表与详情独立滚动，调整窗口后保留选中批号和编辑草稿。\r\n- 常规窗口保持订单表头与合计可见，长订单明细更方便查看。\r\n",
     "draft": false,
