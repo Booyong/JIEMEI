@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.8.1",
+    "body": "- 订单日期和出库日历可选择单日或日期范围，点击“应用”后筛选，“取消”保留原选择。\r\n- 日期面板去掉重复输入和多余说明，快捷选项排列更整齐。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.8.1-x64.zip",
+        "size": 22892132,
+        "digest": "sha256:1768bd92737fa4c792406b7723043240149704c278790049007610e9752fb92c",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.8.1/Jiemei-Windows-v4.8.1-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.8.0",
     "body": "- 扫码枪管理面板按内容收窄，新增、编辑和删除更顺手。\r\n- 出库日历点选日期立即生效，订单日期日历常驻右侧，可快捷切换前后一天。\r\n- 月报横向滚动条加粗，更容易拖动；无数据日期完全留白，查看更清爽。\r\n- 优化版本编号，末位到9后自动进位。\r\n",
     "draft": false,
