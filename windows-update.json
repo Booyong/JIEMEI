@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.7.65",
+    "body": "- 扫码枪枪号居中显示，去掉重复标题和关闭按钮，选择面板更紧凑。\r\n- 出库日报订单来源紧贴原日报展开，位置更直观，查看后无需切换页面。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.7.65-x64.zip",
+        "size": 22790686,
+        "digest": "sha256:48da94336b3193c6640ce9df4a9d521a08549f245e93c5127bc59e61f2999820",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.7.65/Jiemei-Windows-v4.7.65-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.7.64",
     "body": "- 单张标签编辑标明宽40、高30，预览保持原始比例。\r\n- 双列预览与输出使用相同标签规格，列间距随布局方案保存。\r\n- 简化打印渲染，纸张、方向和走纸由系统打印设置处理。\r\n- 保留编号接续、奇数末张留空和失败重试。\r\n",
     "draft": false,
