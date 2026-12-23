@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.7.63",
+    "body": "- 出库日报表头与内容对齐，点击商品直接在旁侧查看订单来源，无需切换页面。\r\n- 出库月报高亮有数据的格子，分隔线更清晰；单行与整表左右移动分开操作。\r\n- 扫码枪面板按内容收窄，去掉选项前的图标，底部清除与管理操作更简洁。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.7.63-x64.zip",
+        "size": 22793991,
+        "digest": "sha256:f5461c25a28e03fa1364780715b360203e1fb3aa8fd81ecc1e74d05908259329",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.7.63/Jiemei-Windows-v4.7.63-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.7.62",
     "body": "- 标签改为单张模板编辑，锁定后查看双列排版，编号自动接续。\r\n- 打印使用系统纸张设置，支持系统打印对话框，不再强制覆盖纸张大小和方向。\r\n- 列间距可按实际标签纸调整，并随布局方案保存。\r\n- 打印区域不足时明确提示，不强行缩放或裁切内容。\r\n",
     "draft": false,
