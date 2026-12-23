@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.8.2",
+    "body": "- 月报日期与数量同步高亮，数据列分隔更清楚，空日期留白。\r\n- 点击每日合计即可筛选当天出货批号，再次点击恢复。\r\n- 展开当月订单时集中显示出货日期，并增加板数与零散箱数。\r\n- 月报布局更紧凑，优化横向滚动和日期位置保存。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.8.2-x64.zip",
+        "size": 22899605,
+        "digest": "sha256:b75ed0e1d01323a82cf11e601d5f69770030bd1a85afb0e2257d86582dcd0540",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.8.2/Jiemei-Windows-v4.8.2-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.8.1",
     "body": "- 订单日期和出库日历可选择单日或日期范围，点击“应用”后筛选，“取消”保留原选择。\r\n- 日期面板去掉重复输入和多余说明，快捷选项排列更整齐。\r\n",
     "draft": false,
