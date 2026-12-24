@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.8.8",
+    "body": "- 电脑端数据读取更流畅。\r\n- 重复打开会显示现有窗口，不再产生多个托盘图标。\r\n- 已保存密码后，下次启动自动登录；手动锁定仍需密码解锁。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.8.8-x64.zip",
+        "size": 23700485,
+        "digest": "sha256:f518cab2cb7860a77829589665a7088b4c358088999a3f7f894d4a839a4add1b",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.8.8/Jiemei-Windows-v4.8.8-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.8.7",
     "body": "- 与手机统一加密备份格式，本地导入和云端恢复无需恢复码。\r\n- 兼容旧版未加密云备份，保留原有电脑授权和本机密码保护。\r\n",
     "draft": false,
@@ -10,48 +24,6 @@
         "size": 23700842,
         "digest": "sha256:19c202211ce1666ea51384dec20023ded19456d37812bda97f5c63065e9bf08f",
         "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.8.7/Jiemei-Windows-v4.8.7-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.8.6",
-    "body": "- 登录界面更简洁，有效授权期间可离线登录，支持记住密码。\r\n- 最小化不再锁定资料；需要时可从托盘右键锁定。\r\n- 恢复码可自动保存到数据目录，也可一键复制。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.8.6-x64.zip",
-        "size": 23705887,
-        "digest": "sha256:9950f5f22df380050fc650be514d9a16c1e1a9d62a036bdd0fd3530a99ca9d77",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.8.6/Jiemei-Windows-v4.8.6-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.8.5",
-    "body": "- 新建订单可直接粘贴截图，预览后识别，并在当前页面切换识别模型。\r\n- 月报悬浮提示每笔订单一行，订单号、商家和数量更好找。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.8.5-x64.zip",
-        "size": 23717251,
-        "digest": "sha256:1b4f3b224475e56fbb49729bee62d991a9fe42149d8fce9265619439d947253a",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.8.5/Jiemei-Windows-v4.8.5-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.8.4",
-    "body": "- 本机资料加密保护，支持快捷锁定与忘记密码恢复。\r\n- 加密备份支持手机、电脑互导及云端恢复。\r\n- 优化日期筛选、月报查看与补打标签操作。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.8.4-x64.zip",
-        "size": 23702895,
-        "digest": "sha256:625dcf419e7ba6b94105527b5e7b42cf3d854e619deb1b129304179d4d9e2bc7",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.8.4/Jiemei-Windows-v4.8.4-x64.zip"
       }
     ]
   }
