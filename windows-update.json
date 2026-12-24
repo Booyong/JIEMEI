@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.9.0",
+    "body": "- 优化电脑端本地登录流程，保留原有登录与授权保护。\r\n- 出库日历查看订单时可按需展开或关闭批号库存。\r\n- 订单打印入口更简洁，左右标签位置设置更清楚。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.9.0-x64.zip",
+        "size": 23678548,
+        "digest": "sha256:0f4855790d88b0fc7aa33e9ee56f9cac08e3faccceda7aa48ae85fd228a91eee",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.9.0/Jiemei-Windows-v4.9.0-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.8.9",
     "body": "- 电脑端数据读取更流畅，出库日历悬停响应更快。\r\n- 保存密码只回填登录框，下次仍需手动点击登录。\r\n- 登录后不再重复检查授权，移除电脑端托盘管理和自动锁定。\r\n- 重复打开会显示现有窗口。\r\n",
     "draft": false,
