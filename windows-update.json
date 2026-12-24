@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.8.6",
+    "body": "- 登录界面更简洁，有效授权期间可离线登录，支持记住密码。\r\n- 最小化不再锁定资料；需要时可从托盘右键锁定。\r\n- 恢复码可自动保存到数据目录，也可一键复制。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.8.6-x64.zip",
+        "size": 23705887,
+        "digest": "sha256:9950f5f22df380050fc650be514d9a16c1e1a9d62a036bdd0fd3530a99ca9d77",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.8.6/Jiemei-Windows-v4.8.6-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.8.5",
     "body": "- 新建订单可直接粘贴截图，预览后识别，并在当前页面切换识别模型。\r\n- 月报悬浮提示每笔订单一行，订单号、商家和数量更好找。\r\n",
     "draft": false,
