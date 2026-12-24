@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.8.7",
+    "body": "- 与手机统一加密备份格式，本地导入和云端恢复无需恢复码。\r\n- 兼容旧版未加密云备份，保留原有电脑授权和本机密码保护。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.8.7-x64.zip",
+        "size": 23700842,
+        "digest": "sha256:19c202211ce1666ea51384dec20023ded19456d37812bda97f5c63065e9bf08f",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.8.7/Jiemei-Windows-v4.8.7-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.8.6",
     "body": "- 登录界面更简洁，有效授权期间可离线登录，支持记住密码。\r\n- 最小化不再锁定资料；需要时可从托盘右键锁定。\r\n- 恢复码可自动保存到数据目录，也可一键复制。\r\n",
     "draft": false,
