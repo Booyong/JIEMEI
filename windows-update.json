@@ -7,8 +7,8 @@
     "assets": [
       {
         "name": "Jiemei-Windows-v4.8.4-x64.zip",
-        "size": 23702902,
-        "digest": "sha256:4210cf2bceda6253a68bdade8cb30c011afbae4f839a29f0e66b6b605414914e",
+        "size": 23702895,
+        "digest": "sha256:625dcf419e7ba6b94105527b5e7b42cf3d854e619deb1b129304179d4d9e2bc7",
         "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.8.4/Jiemei-Windows-v4.8.4-x64.zip"
       }
     ]
