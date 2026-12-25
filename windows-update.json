@@ -1,43 +1,15 @@
 [
   {
-    "tag_name": "windows-v4.9.0",
-    "body": "- 优化电脑端本地登录流程，保留原有登录与授权保护。\r\n- 出库日历查看订单时可按需展开或关闭批号库存。\r\n- 订单打印入口更简洁，左右标签位置设置更清楚。\r\n",
+    "tag_name": "windows-v4.9.1",
+    "body": "- 电脑端打开即进入工作台，无需登录或授权。\r\n- 保留简洁的订单打印入口和左右标签位置设置。\r\n",
     "draft": false,
     "prerelease": false,
     "assets": [
       {
-        "name": "Jiemei-Windows-v4.9.0-x64.zip",
-        "size": 23678548,
-        "digest": "sha256:0f4855790d88b0fc7aa33e9ee56f9cac08e3faccceda7aa48ae85fd228a91eee",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.9.0/Jiemei-Windows-v4.9.0-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.8.9",
-    "body": "- 电脑端数据读取更流畅，出库日历悬停响应更快。\r\n- 保存密码只回填登录框，下次仍需手动点击登录。\r\n- 登录后不再重复检查授权，移除电脑端托盘管理和自动锁定。\r\n- 重复打开会显示现有窗口。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.8.9-x64.zip",
-        "size": 23679891,
-        "digest": "sha256:c526b6f80efb58c3d6833bbd2d0666aeef1a06fe9b709bfb466bcf2fa0f136df",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.8.9/Jiemei-Windows-v4.8.9-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.8.8",
-    "body": "- 电脑端数据读取更流畅。\r\n- 重复打开会显示现有窗口，不再产生多个托盘图标。\r\n- 已保存密码后，下次启动自动登录；手动锁定仍需密码解锁。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.8.8-x64.zip",
-        "size": 23700485,
-        "digest": "sha256:f518cab2cb7860a77829589665a7088b4c358088999a3f7f894d4a839a4add1b",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.8.8/Jiemei-Windows-v4.8.8-x64.zip"
+        "name": "Jiemei-Windows-v4.9.1-x64.zip",
+        "size": 23476537,
+        "digest": "sha256:5636b6469b8aa4c29f679682559c6ffd427ea45f886b346db9e0c94d887f6a26",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.9.1/Jiemei-Windows-v4.9.1-x64.zip"
       }
     ]
   }
