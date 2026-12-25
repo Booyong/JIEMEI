@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.9.3",
+    "body": "- 出库月报的日期与合计箱数合为整块，点击日期、星期或箱数都可并拢查看，再点恢复。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.9.3-x64.zip",
+        "size": 23475601,
+        "digest": "sha256:9254d640e8e8fef38943feadcd24fcf3d0b3f2926219af9cc9d32eea424f8dc6",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.9.3/Jiemei-Windows-v4.9.3-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.9.2",
     "body": "- 补码标签左右设置分列显示，位置调整更清楚。\r\n- 允许按打印机需要调整标签偏移，不再被纸张边界限制。\r\n- 去除侧边栏重复悬浮提示，订单打印按钮名称更明确。\r\n",
     "draft": false,
