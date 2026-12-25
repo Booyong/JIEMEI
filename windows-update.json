@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.9.2",
+    "body": "- 补码标签左右设置分列显示，位置调整更清楚。\r\n- 允许按打印机需要调整标签偏移，不再被纸张边界限制。\r\n- 去除侧边栏重复悬浮提示，订单打印按钮名称更明确。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.9.2-x64.zip",
+        "size": 23474904,
+        "digest": "sha256:53611552b8003fb20f42aaac50d55b391574752a87f570ce26da551b53d80dc8",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.9.2/Jiemei-Windows-v4.9.2-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.9.1",
     "body": "- 电脑端打开即进入工作台，无需登录或授权。\r\n- 保留简洁的订单打印入口和左右标签位置设置。\r\n",
     "draft": false,
