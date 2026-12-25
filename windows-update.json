@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.9.4",
+    "body": "- 订单卡片更紧凑，商家、订单号和箱数更清楚。\r\n- 新建订单可直接选择识别模型，并保留当前选择。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.9.4-x64.zip",
+        "size": 23477171,
+        "digest": "sha256:139db1e040bf17a847d9338c269cd646db72afaa1ba2f180553fb5e475afcab3",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.9.4/Jiemei-Windows-v4.9.4-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.9.3",
     "body": "- 出库月报的日期与合计箱数合为整块，点击日期、星期或箱数都可并拢查看，再点恢复。\r\n",
     "draft": false,
