@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.9.7",
+    "body": "- 成品资料可设置每层箱数，零头货点数更快。\r\n- 库存、订单拣货和余量在零头箱后显示层数与零箱，整板保持简洁。\r\n- 盘点与库存导出同步显示，兼容原有资料和备份。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.9.7-x64.zip",
+        "size": 23535323,
+        "digest": "sha256:fdf63c5dc41c2bde742e8620d267864c00d175f747c3f37189aeea8f3d9f1ad2",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.9.7/Jiemei-Windows-v4.9.7-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.9.6",
     "body": "- 授权页面更简洁，输入授权码即可启用洁美管家。\r\n- 需要帮助时可从页面打开微信联系入口。\r\n- 授权服务支持备用地址，网络异常时连接更稳定。\r\n",
     "draft": false,
