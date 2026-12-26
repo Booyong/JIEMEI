@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.9.8",
+    "body": "- 点击拣货汇总里的产品即可在原处查看来源订单，也可一键全部展开。\r\n- 订单卡片直接显示拣货进度、批号数量、扫码枪和 TS 标志。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.9.8-x64.zip",
+        "size": 23534525,
+        "digest": "sha256:05ec154f09ca1a194b32e87550f764b1f72e84ab3f7515960cfd284591c2d4a5",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.9.8/Jiemei-Windows-v4.9.8-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.9.7",
     "body": "- 成品资料可设置每层箱数，零头货点数更快。\r\n- 库存、订单拣货和余量在零头箱后显示层数与零箱，整板保持简洁。\r\n- 盘点与库存导出同步显示，兼容原有资料和备份。\r\n",
     "draft": false,
