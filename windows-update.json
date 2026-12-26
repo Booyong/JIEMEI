@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.10.0",
+    "body": "- 拣货汇总用点号分开整板和零头，只拣零箱时以蓝色显示。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.10.0-x64.zip",
+        "size": 23532786,
+        "digest": "sha256:ecc35749370ffde4b83069c73e428824214dbb6fc3360d5301ad1eb3d0c67e09",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.10.0/Jiemei-Windows-v4.10.0-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.9.8",
     "body": "- 点击拣货汇总里的产品即可在原处查看来源订单，也可一键全部展开。\r\n- 订单卡片直接显示拣货进度、批号数量、扫码枪和 TS 标志。\r\n",
     "draft": false,
