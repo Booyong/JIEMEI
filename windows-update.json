@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.10.6",
+    "body": "- 修复 GitHub 加速线路解析，更新下载更稳定。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.10.6-x64.zip",
+        "size": 23547067,
+        "digest": "sha256:576353a647a2a5c723411eafbfb43657b0bc0cba451e39d045b80dd34885d09a",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.10.6/Jiemei-Windows-v4.10.6-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.10.1",
     "body": "- 成品编码分别显示首次入库数和当前实物数量，库存为零也能修改每层箱数。\r\n- 填写有误时直接标红对应输入框。\r\n",
     "draft": false,
