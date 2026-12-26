@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.10.1",
+    "body": "- 成品编码分别显示首次入库数和当前实物数量，库存为零也能修改每层箱数。\r\n- 填写有误时直接标红对应输入框。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.10.1-x64.zip",
+        "size": 23538076,
+        "digest": "sha256:f9934dec79701f2b741963c2bca5964a6a6e21bec52d0fda411cce480d3ea152",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.10.1/Jiemei-Windows-v4.10.1-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.10.0",
     "body": "- 拣货汇总用点号分开整板和零头，只拣零箱时以蓝色显示。\r\n",
     "draft": false,
