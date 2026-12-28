@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.11.3",
+    "body": "- 搜索、更新、设置独立显示，常用操作更好找。\r\n- 设置菜单更清爽，主题、线路管理和关于作者集中呈现，支持键盘操作与大字号。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.11.3-x64.zip",
+        "size": 23551831,
+        "digest": "sha256:d4bd9d2de675838001874239404b3d4ae65a297ea6e543875b5aa2747e83263a",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.11.3/Jiemei-Windows-v4.11.3-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.11.2",
     "body": "- 每层箱数按批号独立设置，库存和运单明细不再串用其他批号规格。\r\n- 拣货展开明细直接显示产品码；订单进度条显示产品码及TS要求，找货更清楚。\r\n",
     "draft": false,
