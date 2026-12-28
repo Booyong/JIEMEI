@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.11.4",
+    "body": "- 批号进度换行后保持对齐，最后一行不再拉满，查看更清楚。\r\n- 关于作者改为微信二维码，扫码即可联系作者。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.11.4-x64.zip",
+        "size": 23552208,
+        "digest": "sha256:c9dc82568dae5d30967e183edd6b48eeaf57098001ff61c76957263cf84eb800",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.11.4/Jiemei-Windows-v4.11.4-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.11.3",
     "body": "- 搜索、更新、设置独立显示，常用操作更好找。\r\n- 设置菜单更清爽，主题、线路管理和关于作者集中呈现，支持键盘操作与大字号。\r\n",
     "draft": false,
