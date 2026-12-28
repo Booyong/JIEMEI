@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.11.8",
+    "body": "- 出库日历可向前、向后切换日期，查看相邻日期更方便。\r\n- 可排序表头增加上下箭头，提示更简洁，排序入口更清楚。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.11.8-x64.zip",
+        "size": 23555317,
+        "digest": "sha256:ddc968d7df32919d0e5233b4aa6cfb2c241b1d23eceebe60f1f8aeb4b513a856",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.11.8/Jiemei-Windows-v4.11.8-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.11.7",
     "body": "- 成品资料直接查看入库日期和实物箱数，批号台账更清楚。\r\n- 点击入库日期、入库箱数或实物箱数可切换升降序，再点恢复默认；也可一键恢复默认排序。\r\n",
     "draft": false,
