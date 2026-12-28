@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.11.7",
+    "body": "- 成品资料直接查看入库日期和实物箱数，批号台账更清楚。\r\n- 点击入库日期、入库箱数或实物箱数可切换升降序，再点恢复默认；也可一键恢复默认排序。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.11.7-x64.zip",
+        "size": 23555286,
+        "digest": "sha256:cd49c5128d710a58d9176aad6ff7c2ec0f00037728e8e54137e63cd178be77ca",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.11.7/Jiemei-Windows-v4.11.7-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.11.6",
     "body": "- 订单来源中有无扫码枪的显示更整齐，状态与数量对齐，查看更清楚。\r\n",
     "draft": false,
