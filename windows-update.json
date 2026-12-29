@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.12.5",
+    "body": "- 电脑端云备份列表按内容宽度排列，时间、大小和恢复按钮紧邻记录，不再随窗口拉宽。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.12.5-x64.zip",
+        "size": 23623377,
+        "digest": "sha256:60e3fe428966b4f086f00e69e6b5d6081e2094a2a6a52968e0919d3fc60f1fb2",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.12.5/Jiemei-Windows-v4.12.5-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.12.4",
     "body": "- 云备份记录改为紧凑单行，日期、时间与恢复操作对齐，分组标签更简洁。\r\n- 打卡云备份仅允许访问当前登录账号的记录。\r\n",
     "draft": false,
@@ -262,20 +276,6 @@
         "size": 23532786,
         "digest": "sha256:ecc35749370ffde4b83069c73e428824214dbb6fc3360d5301ad1eb3d0c67e09",
         "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.10.0/Jiemei-Windows-v4.10.0-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.9.7",
-    "body": "- 成品资料可设置每层箱数，零头货点数更快。\r\n- 库存、订单拣货和余量在零头箱后显示层数与零箱，整板保持简洁。\r\n- 盘点与库存导出同步显示，兼容原有资料和备份。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.9.7-x64.zip",
-        "size": 23535323,
-        "digest": "sha256:fdf63c5dc41c2bde742e8620d267864c00d175f747c3f37189aeea8f3d9f1ad2",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.9.7/Jiemei-Windows-v4.9.7-x64.zip"
       }
     ]
   }
