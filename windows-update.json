@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.12.3",
+    "body": "- 云端备份按账号内部编号分组展示，手动及每日自动上传互不覆盖；名称简化为编号、日期及序号。\r\n- 仅主管理员可管理云账号，登录框不再显示示例账号。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.12.3-x64.zip",
+        "size": 23617293,
+        "digest": "sha256:7bedb4ef181dfd9f34c14e149d8d6a426e42d78330fd9801145deaa1f9f2b526",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.12.3/Jiemei-Windows-v4.12.3-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.12.1",
     "body": "- 新建云账号和修改密码不再预填默认密码，均由您自行设置。\r\n",
     "draft": false,
