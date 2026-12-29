@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.12.6",
+    "body": "- 当前登录账号的云备份分组显示“本机”，其他分组保留编号，识别更方便。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.12.6-x64.zip",
+        "size": 23623139,
+        "digest": "sha256:9f32b4bb5f05c5d339fc6a5bdbccf3b840e0e2c9efa10c6a4d3177470f395545",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.12.6/Jiemei-Windows-v4.12.6-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.12.5",
     "body": "- 电脑端云备份列表按内容宽度排列，时间、大小和恢复按钮紧邻记录，不再随窗口拉宽。\r\n",
     "draft": false,
@@ -262,20 +276,6 @@
         "size": 23538076,
         "digest": "sha256:f9934dec79701f2b741963c2bca5964a6a6e21bec52d0fda411cce480d3ea152",
         "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.10.1/Jiemei-Windows-v4.10.1-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.10.0",
-    "body": "- 拣货汇总用点号分开整板和零头，只拣零箱时以蓝色显示。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.10.0-x64.zip",
-        "size": 23532786,
-        "digest": "sha256:ecc35749370ffde4b83069c73e428824214dbb6fc3360d5301ad1eb3d0c67e09",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.10.0/Jiemei-Windows-v4.10.0-x64.zip"
       }
     ]
   }
