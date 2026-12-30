@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.13.6",
+    "body": "- 入库详情减少重复悬浮提示，查看更清爽。\r\n- 订单进度的箱数、板数蓝色突出，更容易辨认。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.13.6-x64.zip",
+        "size": 23636409,
+        "digest": "sha256:dbdf15c788adccc178db4be09c3aa9fea38275214be5af2682dafb1d12d2c59c",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.13.6/Jiemei-Windows-v4.13.6-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.13.3",
     "body": "- 今日出货订单外框高亮、优先展示，完成出库后自动恢复，重点订单更清楚。\r\n- 商品表拣货列放在最前，箱数与件数相邻，操作更顺手。\r\n",
     "draft": false,
@@ -70,212 +84,114 @@
     ]
   },
   {
-    "tag_name": "windows-v4.12.7",
-    "body": "- 菜单调整为“入库详情”和“库存明细”，查找更直观。\r\n- 入库批号可按库存状态和入库年份快捷筛选，零库存自动收起，历史记录仍可查询。\r\n- 未填写入库日期的批号可单独查看，补货后自动回到有库存列表。\r\n",
+    "tag_name": "windows-v4.10.9",
+    "body": "- 拣货汇总和展开明细的板数与零箱改用加号连接，数量更直观。\r\n- 外层只看板与箱，展开后再查看层数与尾箱。\r\n",
     "draft": false,
     "prerelease": false,
     "assets": [
       {
-        "name": "Jiemei-Windows-v4.12.7-x64.zip",
-        "size": 23623130,
-        "digest": "sha256:56ff30a6ab887214d94d3dc28a115303ad57ed73ec66d8db683e6e6f970041da",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.12.7/Jiemei-Windows-v4.12.7-x64.zip"
+        "name": "Jiemei-Windows-v4.10.9-x64.zip",
+        "size": 23547527,
+        "digest": "sha256:2270658f5bc79649835ec7f3adb175bb60b93f4501f2f51db2fa2db66fdaf44a",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.10.9/Jiemei-Windows-v4.10.9-x64.zip"
       }
     ]
   },
   {
-    "tag_name": "windows-v4.12.6",
-    "body": "- 当前登录账号的云备份分组显示“本机”，其他分组保留编号，识别更方便。\r\n",
+    "tag_name": "windows-v4.10.8",
+    "body": "- 待拣货和已拣货的外层汇总只显示板数与零箱，查看更清楚。\r\n- 展开具体订单后，仍可查看层数与尾箱拆分。\r\n",
     "draft": false,
     "prerelease": false,
     "assets": [
       {
-        "name": "Jiemei-Windows-v4.12.6-x64.zip",
-        "size": 23623139,
-        "digest": "sha256:9f32b4bb5f05c5d339fc6a5bdbccf3b840e0e2c9efa10c6a4d3177470f395545",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.12.6/Jiemei-Windows-v4.12.6-x64.zip"
+        "name": "Jiemei-Windows-v4.10.8-x64.zip",
+        "size": 23547559,
+        "digest": "sha256:0448c5885270f8d987d00f50eb1011bd55c12cfff7e7911917a7e6d04436f265",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.10.8/Jiemei-Windows-v4.10.8-x64.zip"
       }
     ]
   },
   {
-    "tag_name": "windows-v4.12.5",
-    "body": "- 电脑端云备份列表按内容宽度排列，时间、大小和恢复按钮紧邻记录，不再随窗口拉宽。\r\n",
+    "tag_name": "windows-v4.10.7",
+    "body": "- 修复部分旧资料打开后，待拣货和已拣货汇总读取失败的问题。\r\n- 自动兼容旧资料，保留原有订单、库存及已填写的层数规格。\r\n",
     "draft": false,
     "prerelease": false,
     "assets": [
       {
-        "name": "Jiemei-Windows-v4.12.5-x64.zip",
-        "size": 23623377,
-        "digest": "sha256:60e3fe428966b4f086f00e69e6b5d6081e2094a2a6a52968e0919d3fc60f1fb2",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.12.5/Jiemei-Windows-v4.12.5-x64.zip"
+        "name": "Jiemei-Windows-v4.10.7-x64.zip",
+        "size": 23547736,
+        "digest": "sha256:fcf574b41fc49c22aa0f989c714bd3aa625272b744e3ef3b54c81216757b66a9",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.10.7/Jiemei-Windows-v4.10.7-x64.zip"
       }
     ]
   },
   {
-    "tag_name": "windows-v4.12.4",
-    "body": "- 云备份记录改为紧凑单行，日期、时间与恢复操作对齐，分组标签更简洁。\r\n- 打卡云备份仅允许访问当前登录账号的记录。\r\n",
+    "tag_name": "windows-v4.10.6",
+    "body": "- 修复 GitHub 加速线路解析，更新下载更稳定。\r\n",
     "draft": false,
     "prerelease": false,
     "assets": [
       {
-        "name": "Jiemei-Windows-v4.12.4-x64.zip",
-        "size": 23618462,
-        "digest": "sha256:b74fb8ac77eb61cb3c3ce5dffee3686222bf8ff46f5bf7a969dabc73d44ec634",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.12.4/Jiemei-Windows-v4.12.4-x64.zip"
+        "name": "Jiemei-Windows-v4.10.6-x64.zip",
+        "size": 23547067,
+        "digest": "sha256:576353a647a2a5c723411eafbfb43657b0bc0cba451e39d045b80dd34885d09a",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.10.6/Jiemei-Windows-v4.10.6-x64.zip"
       }
     ]
   },
   {
-    "tag_name": "windows-v4.12.3",
-    "body": "- 云端备份按账号内部编号分组展示，手动及每日自动上传互不覆盖；名称简化为编号、日期及序号。\r\n- 仅主管理员可管理云账号，登录框不再显示示例账号。\r\n",
+    "tag_name": "windows-v4.10.1",
+    "body": "- 成品编码分别显示首次入库数和当前实物数量，库存为零也能修改每层箱数。\r\n- 填写有误时直接标红对应输入框。\r\n",
     "draft": false,
     "prerelease": false,
     "assets": [
       {
-        "name": "Jiemei-Windows-v4.12.3-x64.zip",
-        "size": 23617293,
-        "digest": "sha256:7bedb4ef181dfd9f34c14e149d8d6a426e42d78330fd9801145deaa1f9f2b526",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.12.3/Jiemei-Windows-v4.12.3-x64.zip"
+        "name": "Jiemei-Windows-v4.10.1-x64.zip",
+        "size": 23538076,
+        "digest": "sha256:f9934dec79701f2b741963c2bca5964a6a6e21bec52d0fda411cce480d3ea152",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.10.1/Jiemei-Windows-v4.10.1-x64.zip"
       }
     ]
   },
   {
-    "tag_name": "windows-v4.12.1",
-    "body": "- 新建云账号和修改密码不再预填默认密码，均由您自行设置。\r\n",
+    "tag_name": "windows-v4.10.0",
+    "body": "- 拣货汇总用点号分开整板和零头，只拣零箱时以蓝色显示。\r\n",
     "draft": false,
     "prerelease": false,
     "assets": [
       {
-        "name": "Jiemei-Windows-v4.12.1-x64.zip",
-        "size": 23599976,
-        "digest": "sha256:f21a9f7c0422908a7c4303af0f3ca358c4e2bc267367d71ad5adc9a3355d9a5f",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.12.1/Jiemei-Windows-v4.12.1-x64.zip"
+        "name": "Jiemei-Windows-v4.10.0-x64.zip",
+        "size": 23532786,
+        "digest": "sha256:ecc35749370ffde4b83069c73e428824214dbb6fc3360d5301ad1eb3d0c67e09",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.10.0/Jiemei-Windows-v4.10.0-x64.zip"
       }
     ]
   },
   {
-    "tag_name": "windows-v4.12.0",
-    "body": "- 修复电脑版恢复云端备份时报“备份包无效或过大”的问题。\r\n- 恢复手机备份更顺畅，恢复前仍自动保留电脑原有资料。\r\n",
+    "tag_name": "windows-v4.9.7",
+    "body": "- 成品资料可设置每层箱数，零头货点数更快。\r\n- 库存、订单拣货和余量在零头箱后显示层数与零箱，整板保持简洁。\r\n- 盘点与库存导出同步显示，兼容原有资料和备份。\r\n",
     "draft": false,
     "prerelease": false,
     "assets": [
       {
-        "name": "Jiemei-Windows-v4.12.0-x64.zip",
-        "size": 23600568,
-        "digest": "sha256:accacd531bca9b8d188c97fe462630e7468667743252a9c0fe42f2381d02f0d0",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.12.0/Jiemei-Windows-v4.12.0-x64.zip"
+        "name": "Jiemei-Windows-v4.9.7-x64.zip",
+        "size": 23535323,
+        "digest": "sha256:fdf63c5dc41c2bde742e8620d267864c00d175f747c3f37189aeea8f3d9f1ad2",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.9.7/Jiemei-Windows-v4.9.7-x64.zip"
       }
     ]
   },
   {
-    "tag_name": "windows-v4.11.9",
-    "body": "- 授权到期与断网校验更可靠，电脑时间异常时会明确提示。\r\n- 软件运行中及恢复前台时自动检查授权，重新联网后可恢复使用，保留工作台草稿。\r\n",
+    "tag_name": "windows-v4.9.6",
+    "body": "- 授权页面更简洁，输入授权码即可启用洁美管家。\r\n- 需要帮助时可从页面打开微信联系入口。\r\n- 授权服务支持备用地址，网络异常时连接更稳定。\r\n",
     "draft": false,
     "prerelease": false,
     "assets": [
       {
-        "name": "Jiemei-Windows-v4.11.9-x64.zip",
-        "size": 23560271,
-        "digest": "sha256:67e77d8a47a54c05078611a805a268f38273a5680c08ced00b3431bfc77ff249",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.11.9/Jiemei-Windows-v4.11.9-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.11.8",
-    "body": "- 出库日历可向前、向后切换日期，查看相邻日期更方便。\r\n- 可排序表头增加上下箭头，提示更简洁，排序入口更清楚。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.11.8-x64.zip",
-        "size": 23555317,
-        "digest": "sha256:ddc968d7df32919d0e5233b4aa6cfb2c241b1d23eceebe60f1f8aeb4b513a856",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.11.8/Jiemei-Windows-v4.11.8-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.11.7",
-    "body": "- 成品资料直接查看入库日期和实物箱数，批号台账更清楚。\r\n- 点击入库日期、入库箱数或实物箱数可切换升降序，再点恢复默认；也可一键恢复默认排序。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.11.7-x64.zip",
-        "size": 23555286,
-        "digest": "sha256:cd49c5128d710a58d9176aad6ff7c2ec0f00037728e8e54137e63cd178be77ca",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.11.7/Jiemei-Windows-v4.11.7-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.11.6",
-    "body": "- 订单来源中有无扫码枪的显示更整齐，状态与数量对齐，查看更清楚。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.11.6-x64.zip",
-        "size": 23552723,
-        "digest": "sha256:67d4e4f8140f743fc708b5082eb31af9ec03fc3ef6358715edcb7068602340cd",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.11.6/Jiemei-Windows-v4.11.6-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.11.5",
-    "body": "- 更新图标更清楚，与搜索和设置风格统一，更容易辨认。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.11.5-x64.zip",
-        "size": 23552417,
-        "digest": "sha256:ee20df52fc2c84834230036b7a6bae40b5184e7f0739362a4f7652df06f197f4",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.11.5/Jiemei-Windows-v4.11.5-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.11.4",
-    "body": "- 批号进度换行后保持对齐，最后一行不再拉满，查看更清楚。\r\n- 关于作者改为微信二维码，扫码即可联系作者。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.11.4-x64.zip",
-        "size": 23552208,
-        "digest": "sha256:c9dc82568dae5d30967e183edd6b48eeaf57098001ff61c76957263cf84eb800",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.11.4/Jiemei-Windows-v4.11.4-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.11.3",
-    "body": "- 搜索、更新、设置独立显示，常用操作更好找。\r\n- 设置菜单更清爽，主题、线路管理和关于作者集中呈现，支持键盘操作与大字号。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.11.3-x64.zip",
-        "size": 23551831,
-        "digest": "sha256:d4bd9d2de675838001874239404b3d4ae65a297ea6e543875b5aa2747e83263a",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.11.3/Jiemei-Windows-v4.11.3-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.11.2",
-    "body": "- 每层箱数按批号独立设置，库存和运单明细不再串用其他批号规格。\r\n- 拣货展开明细直接显示产品码；订单进度条显示产品码及TS要求，找货更清楚。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.11.2-x64.zip",
-        "size": 23554340,
-        "digest": "sha256:826d114990dc95ad917962380d9ca0552eaef0ca751ccc42cf3e33633fddef47",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.11.2/Jiemei-Windows-v4.11.2-x64.zip"
+        "name": "Jiemei-Windows-v4.9.6-x64.zip",
+        "size": 23531602,
+        "digest": "sha256:02cb74c5bcf6537660511dc36b4774a4514224a3f8890f16d76e4f46cfee9ebc",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.9.6/Jiemei-Windows-v4.9.6-x64.zip"
       }
     ]
   }
