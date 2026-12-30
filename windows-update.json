@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.13.2",
+    "body": "- 批号资料的入库日期在下方展开小日历，选择更方便。\r\n- 未填写的日期不会自动补填，取消选择保持原值。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.13.2-x64.zip",
+        "size": 23635046,
+        "digest": "sha256:101c7b23eb68d730fd3c91f4067587b33073892faeff1bd70985df6d109677ed",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.13.2/Jiemei-Windows-v4.13.2-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.13.1",
     "body": "- 新建订单日期在按钮下方展开小日历，点选一天即可完成。\r\n- 产品明细按产品码、批号、箱数顺序录入，库存和库位更直观。\r\n- 保留草稿与继续添加，减少重复输入。\r\n",
     "draft": false,
@@ -262,20 +276,6 @@
         "size": 23554267,
         "digest": "sha256:559f5c7aa2d01d179988d560a2643669622dfe2540fb8490d3f8e58721eb9e3d",
         "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.11.1/Jiemei-Windows-v4.11.1-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.10.9",
-    "body": "- 拣货汇总和展开明细的板数与零箱改用加号连接，数量更直观。\r\n- 外层只看板与箱，展开后再查看层数与尾箱。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.10.9-x64.zip",
-        "size": 23547527,
-        "digest": "sha256:2270658f5bc79649835ec7f3adb175bb60b93f4501f2f51db2fa2db66fdaf44a",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.10.9/Jiemei-Windows-v4.10.9-x64.zip"
       }
     ]
   }
