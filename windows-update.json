@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.12.9",
+    "body": "- 订单进度简化为“产品码 · 箱数”，紧凑横向显示。\r\n- 悬浮提示只显示批号和批号日期，信息更清楚。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.12.9-x64.zip",
+        "size": 23625074,
+        "digest": "sha256:f25ba197fb8ff335ab12da720e9ec5072913853b6d548202764a316ca06d9975",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.12.9/Jiemei-Windows-v4.12.9-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.12.7",
     "body": "- 菜单调整为“入库详情”和“库存明细”，查找更直观。\r\n- 入库批号可按库存状态和入库年份快捷筛选，零库存自动收起，历史记录仍可查询。\r\n- 未填写入库日期的批号可单独查看，补货后自动回到有库存列表。\r\n",
     "draft": false,
@@ -262,20 +276,6 @@
         "size": 23547736,
         "digest": "sha256:fcf574b41fc49c22aa0f989c714bd3aa625272b744e3ef3b54c81216757b66a9",
         "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.10.7/Jiemei-Windows-v4.10.7-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "windows-v4.10.6",
-    "body": "- 修复 GitHub 加速线路解析，更新下载更稳定。\r\n",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "Jiemei-Windows-v4.10.6-x64.zip",
-        "size": 23547067,
-        "digest": "sha256:576353a647a2a5c723411eafbfb43657b0bc0cba451e39d045b80dd34885d09a",
-        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.10.6/Jiemei-Windows-v4.10.6-x64.zip"
       }
     ]
   }
