@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.14.0",
+    "body": "- 库存日期使用迷你日历，单日选择更简单。\r\n- 日历紧贴日期按钮展开，可快速切回今天或全部。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.14.0-x64.zip",
+        "size": 23636485,
+        "digest": "sha256:0265eb9159a26f50a24a4b05eba8cc26f871e70cbb7a307333ba115f78b47c65",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.14.0/Jiemei-Windows-v4.14.0-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.13.9",
     "body": "- 出库月报减少重复提示，查看更清爽。\r\n- 库存流水隐藏“入库 0 箱”，重点信息更清楚。\r\n",
     "draft": false,
