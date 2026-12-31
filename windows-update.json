@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.14.6",
+    "body": "- 工作台新增商家出库榜和产品码出库榜，按箱数或件数查看排名和占比。\r\n- 点商家看常拿的产品，点产品看哪些商家拿得多，还能核对运单和批号。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.14.6-x64.zip",
+        "size": 23653563,
+        "digest": "sha256:d428af33c2969b713c7fe59afb9d499bd1f8e33ba6637aee2c14059ccc9934a6",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.14.6/Jiemei-Windows-v4.14.6-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.14.5",
     "body": "- 出库日历的“搜索全部历史”改用高亮按钮，切换搜索范围更直观。\r\n- 库存明细可直接查看当前批次的累计出库、入库箱数，按日期核对更方便。\r\n",
     "draft": false,
