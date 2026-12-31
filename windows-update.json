@@ -1,5 +1,33 @@
 [
   {
+    "tag_name": "windows-v4.14.9",
+    "body": "- 商家和产品码出库榜可直接滚动查看全部排名，点商家看产品，点产品看商家。\r\n- 每张榜单可单独查看全部历史、年度、季度或自选日期，自动记住筛选条件。\r\n- 支持多选商家、产品码和批号，按箱数、件数、订单数等查看排名。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.14.9-x64.zip",
+        "size": 23691081,
+        "digest": "sha256:f3bb48d4692c1e9b9fc72ec5283eeb1795d4a66cf1a1e476fd2c99b1c5af87d3",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.14.9/Jiemei-Windows-v4.14.9-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag_name": "windows-v4.14.7",
+    "body": "- 库存明细中，鼠标移到产品码上即可查看品名，其他数据列不再重复弹出提示。\r\n- 整板数量的单位已更正为“板”。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.14.7-x64.zip",
+        "size": 23652698,
+        "digest": "sha256:4d3140016b588db736fdc9b02928a0629e97daee8195d0b3dc405e032b33f4f3",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.14.7/Jiemei-Windows-v4.14.7-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.14.6",
     "body": "- 工作台新增商家出库榜和产品码出库榜，按箱数或件数查看排名和占比。\r\n- 点商家看常拿的产品，点产品看哪些商家拿得多，还能核对运单和批号。\r\n",
     "draft": false,
