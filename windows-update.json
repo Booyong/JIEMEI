@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.15.1",
+    "body": "- AI 设置新增 JIEMEI 本机连接，复制配置后即可用 AI 查询库存、订单、出库报表和工作台数据。复制结果显示在窗口右上角。\r\n- 支持单独开启截图建单。核对商家、运单号、批号和箱数后保存为未完成订单，不自动出库。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.15.1-x64.zip",
+        "size": 23740406,
+        "digest": "sha256:51f1c3c61cc62ae07ae2d121ac7ec5dcc45401cd540da8140826e51aefb47805",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.15.1/Jiemei-Windows-v4.15.1-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.14.9",
     "body": "- 商家和产品码出库榜可直接滚动查看全部排名，点商家看产品，点产品看商家。\r\n- 每张榜单可单独查看全部历史、年度、季度或自选日期，自动记住筛选条件。\r\n- 支持多选商家、产品码和批号，按箱数、件数、订单数等查看排名。\r\n",
     "draft": false,
