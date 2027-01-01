@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.15.2",
+    "body": "- AI 设置新增业务技能，可查看、复制和导出经营日报、库存分析、补货建议、商家分析、订单检查、工作台解读和智能建单步骤。\r\n- 支持让 AI 按商家或产品查询实际出库排名，比较箱数、订单数和出库频率。\r\n- 智能建单随截图建单开关开放，仍需在电脑端核对后保存。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.15.2-x64.zip",
+        "size": 23751802,
+        "digest": "sha256:f3f9d7d6bc9b5745358edde0ba2c777c04130f4712e5afa8bf9a27095e3162d3",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.15.2/Jiemei-Windows-v4.15.2-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.15.1",
     "body": "- AI 设置新增 JIEMEI 本机连接，复制配置后即可用 AI 查询库存、订单、出库报表和工作台数据。复制结果显示在窗口右上角。\r\n- 支持单独开启截图建单。核对商家、运单号、批号和箱数后保存为未完成订单，不自动出库。\r\n",
     "draft": false,
