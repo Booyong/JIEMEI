@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "windows-v4.15.5",
+    "body": "- 点击「复制 MCP 配置给AI」即可复制完整的本机连接配置，无需选择格式或手动补填。\r\n- 收藏模型列表直接显示，切换模型时保存按钮保持原位。\r\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Jiemei-Windows-v4.15.5-x64.zip",
+        "size": 23796040,
+        "digest": "sha256:78b51559f23a8500460b483b47c912655fb6af19854be06c9f4cf8934252979f",
+        "browser_download_url": "https://github.com/Booyong/JIEMEI/releases/download/windows-v4.15.5/Jiemei-Windows-v4.15.5-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "windows-v4.15.3",
     "body": "- AI 设置分为图片识别、MCP 连接和内置技能三个标签，切换时保留输入，常用模型可收藏。\r\n- 支持让 AI 回溯指定日期的日末实存、按订单核对实际出库时间。开启全库只读后，还可直接查询当前资料库的业务表。\r\n- 已启用的业务技能随连接自动发送，无需单独复制。\r\n",
     "draft": false,
